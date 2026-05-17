@@ -4,6 +4,7 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import { Points, PointMaterial } from "@react-three/drei";
 import * as THREE from "three";
 import { useRef, useState, useMemo, useEffect } from "react";
+import profilePic from "../assets/images/profile_pic.jpg";
 
 function SequentialTypewriter() {
   const lines = useMemo(() => [
@@ -278,7 +279,7 @@ export default function Hero() {
                 />
 
                 <img
-                  src="/src/assets/images/profile_pic.jpg"
+                  src={profilePic}
                   alt="Shashi Kumar"
                   className="w-full h-full object-cover object-top rounded-[1.5rem] grayscale-[0.2] transition-all duration-1000 ease-out group-hover:grayscale-0 group-hover:scale-110"
                   referrerPolicy="no-referrer"
